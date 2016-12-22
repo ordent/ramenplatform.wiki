@@ -39,9 +39,11 @@ This is the combination of the two techniques above. The image will be resized t
 ### Type
 
 You can change the image type to different image type (jpg -> png) (png -> jpg). Careful though, wrong image type will resulted in corrupted saved file.
+
     "avatar_type" : "png"
 
 ### Quality
 
 The quality of the saved image (0-100), less value means less quality of the image.
+
     "avatar_quality" : 100
